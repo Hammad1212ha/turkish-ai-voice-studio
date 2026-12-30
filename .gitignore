@@ -1,0 +1,9 @@
+﻿.venv/
+__pycache__/
+*.pyc
+*.bak.py
+output/*.mp3
+projects/*.json
+database/history.json
+.env
+credentials.json

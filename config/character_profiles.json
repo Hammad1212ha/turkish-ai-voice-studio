@@ -1,0 +1,26 @@
+{
+  "Male1": {
+    "voice": "ru-RU-DmitryNeural",
+    "rate": 0,
+    "pitch": 7,
+    "volume": 17
+  },
+  "Male2": {
+    "voice": "ru-RU-DmitryNeural",
+    "rate": -6,
+    "pitch": -12,
+    "volume": 2
+  },
+  "Female1": {
+    "voice": "ru-RU-SvetlanaNeural",
+    "rate": 0,
+    "pitch": 0,
+    "volume": 0
+  },
+  "Female2": {
+    "voice": "ru-RU-SvetlanaNeural",
+    "rate": 5,
+    "pitch": 10,
+    "volume": -2
+  }
+}
