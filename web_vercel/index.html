@@ -30,18 +30,23 @@
   <audio id="player" controls></audio>
   <a id="dlBtn" class="dl" download="Story_Artist.mp3">Download MP3</a>
   <script>
+    const apiInput = document.getElementById("apiUrl");
     const genBtn = document.getElementById("genBtn");
     const dlBtn = document.getElementById("dlBtn");
     const player = document.getElementById("player");
     const statusEl = document.getElementById("status");
     let prevUrl = null;
 
+    apiInput.value = localStorage.getItem("story_api_url") || "";
+    apiInput.addEventListener("change", () => localStorage.setItem("story_api_url", apiInput.value.trim()));
+
     genBtn.onclick = async () => {
-      const apiUrl = document.getElementById("apiUrl").value.trim();
+      const apiUrl = apiInput.value.trim();
       const script = document.getElementById("script").value.trim();
       if (!apiUrl) return alert("Pehle Backend TTS API URL daalein.");
       if (!script) return alert("Script likhein.");
 
+      localStorage.setItem("story_api_url", apiUrl);
       genBtn.disabled = true;
       statusEl.textContent = "Generating audio...";
       dlBtn.style.display = "none";
